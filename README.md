@@ -4,7 +4,11 @@ An immersive retelling of the Mahābhārata, carved into a living ivory-plaster 
 
 Designed and developed by **Made of Next**. © 2026 Made of Next. All rights reserved.
 
-Follow the studio on Instagram: [@madeofnext](https://www.instagram.com/madeofnext/)
+**Made of Next** — website design and development studio.
+
+- Studio: [madeofnext-study-git-services-rigs-kkj13.vercel.app](https://madeofnext-study-git-services-rigs-kkj13.vercel.app/)
+- Instagram: [@madeofnext](https://www.instagram.com/madeofnext/)
+- Live experience: [mahabharata-eighteen-eclipses.vercel.app](https://mahabharata-eighteen-eclipses.vercel.app/)
 
 ## The experience
 
